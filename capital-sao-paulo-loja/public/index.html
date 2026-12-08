@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b5122b"><meta name="description" content="Loja oficial Capital São Paulo Roleplay">
+  <title>Capital São Paulo — Loja Oficial</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#inicio"><span class="brand-mark">C</span><span><b>CAPITAL</b><small>SÃO PAULO ROLEPLAY</small></span></a><nav><a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#produtos">Produtos</a><a href="#ajuda">Ajuda</a></nav><button class="cart-button" id="open-cart">Sacola <span id="cart-count">0</span></button></header>
+<main>
+<section class="hero" id="inicio"><div class="hero-copy"><span class="eyebrow">◆ LOJA OFICIAL • CAPITAL SÃO PAULO</span><h1>SUA HISTÓRIA.<br><em>SEU LEGADO.</em></h1><p>Fortaleça sua jornada na cidade com benefícios exclusivos, veículos e vantagens especiais.</p><a class="primary" href="#produtos">Explorar produtos <span>↗</span></a><div class="hero-note"><span class="live-dot"></span> Benefícios para sua experiência na cidade</div></div><div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="city-card"><span>CAPITAL</span><strong>SP</strong><small>ROLEPLAY</small></div><div class="hero-stamp">SUA CIDADE<br>SEU CAMINHO</div></div></section>
+<section class="trust-row"><div><b>COMPRA SEGURA</b><small>Pagamento protegido pelo provedor</small></div><div><b>ENTREGA AUTOMÁTICA</b><small>Após confirmação do pagamento</small></div><div><b>SUPORTE</b><small>Atendimento da comunidade</small></div></section>
+<section class="section" id="categorias"><div class="section-head"><div><span class="eyebrow">ENCONTRE O QUE PROCURA</span><h2>Explore a loja</h2></div><p>Escolha uma categoria e encontre o benefício ideal.</p></div><div class="category-grid" id="category-list"></div></section>
+<section class="section products-section" id="produtos"><div class="section-head"><div><span class="eyebrow">SELEÇÃO CAPITAL</span><h2>Produtos em destaque</h2></div><div class="filters" id="filters"><button class="active" data-filter="Todos">Todos</button></div></div><div class="product-grid" id="product-list"></div></section>
+<section class="help-banner" id="ajuda"><div><span class="eyebrow">PRECISA DE AJUDA?</span><h2>Estamos aqui para ajudar.</h2><p>Fale com a equipe oficial da Capital São Paulo.</p></div><a class="secondary" href="#" id="discord-link">Acessar suporte ↗</a></section>
+</main>
+<footer><a class="brand" href="#inicio"><span class="brand-mark">C</span><span><b>CAPITAL</b><small>SÃO PAULO ROLEPLAY</small></span></a><span>© <span id="year"></span> Capital São Paulo. Todos os direitos reservados.</span><span>LOJA OFICIAL</span></footer>
+<div class="drawer-backdrop" id="backdrop"></div><aside class="cart-drawer" id="cart-drawer"><div class="drawer-head"><h2>Sua sacola</h2><button id="close-cart" aria-label="Fechar">✕</button></div><div id="cart-items" class="cart-items"><p class="empty">Sua sacola está vazia.</p></div><div class="drawer-foot"><div class="total"><span>Total</span><b id="cart-total">R$ 0,00</b></div><button class="primary checkout" id="checkout">Continuar para pagamento</button><small>Você será direcionado ao ambiente seguro do Mercado Pago. Informe seu e-mail e ID do personagem para concluir.</small></div></aside>
+<div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>

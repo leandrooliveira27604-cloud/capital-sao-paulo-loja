@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "VIP",
+    "Veículos",
+    "Pacotes",
+    "Serviços"
+  ],
+  "products": [
+    {
+      "id": "vip-bronze",
+      "name": "VIP Bronze",
+      "category": "VIP",
+      "price": 29.9,
+      "description": "Benefícios iniciais para sua jornada na Capital.",
+      "tag": "POPULAR",
+      "delivery": {
+        "type": "group",
+        "value": "vipbronze"
+      }
+    },
+    {
+      "id": "vip-prata",
+      "name": "VIP Prata",
+      "category": "VIP",
+      "price": 49.9,
+      "description": "Mais vantagens e reconhecimento na cidade.",
+      "tag": "DESTAQUE",
+      "delivery": {
+        "type": "group",
+        "value": "vipprata"
+      }
+    },
+    {
+      "id": "vip-ouro",
+      "name": "VIP Ouro",
+      "category": "VIP",
+      "price": 79.9,
+      "description": "Uma experiência premium na Capital.",
+      "tag": "PREMIUM",
+      "delivery": {
+        "type": "group",
+        "value": "vipouro"
+      }
+    },
+    {
+      "id": "cash-pack",
+      "name": "Pacote de apoio",
+      "category": "Pacotes",
+      "price": 19.9,
+      "description": "Produto demonstrativo: configure o benefício e a quantidade no painel.",
+      "tag": "NOVO"
+    },
+    {
+      "id": "vehicle-pack",
+      "name": "Pacote de veículos",
+      "category": "Veículos",
+      "price": 39.9,
+      "description": "Produto demonstrativo: defina os veículos autorizados para venda.",
+      "tag": ""
+    },
+    {
+      "id": "custom-service",
+      "name": "Personalização",
+      "category": "Serviços",
+      "price": 14.9,
+      "description": "Produto demonstrativo para serviços especiais.",
+      "tag": ""
+    }
+  ]
+}
